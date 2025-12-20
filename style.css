@@ -241,6 +241,7 @@ body {
 }
 
 /* For medium screens up to 1200px */
+
 @media screen and (max-width: 1200px) and (min-width: 769px) {
   .first-block {
     padding-left: 60px;
@@ -257,11 +258,13 @@ body {
     align-items: center;
     text-align: center;
   }
+
 .write-btn {
     width: 200px;
     height: 60px;
     font-size: 15px;
     margin-top: 40px;
+
   }
 
   .how-i-work-image {
@@ -316,6 +319,7 @@ body {
     padding-right: 20px;
     padding-bottom: 20px;
     height: auto;
+
   }
 
   .third-block {
@@ -381,7 +385,6 @@ body {
   body {
     font-size: 14px;
     letter-spacing: 0.05em;
-
   }
 
   .title {
